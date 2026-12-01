@@ -310,7 +310,7 @@ body { max-width: 100%; overflow-x: clip; }
 .work-item { min-width: 0; overflow-wrap: anywhere; }
 
 @media (max-width: 880px) {
-  .profile-hero-inner { padding: 52px 0 58px; gap: 34px; }
+  .profile-hero-inner { padding: 52px 0 58px; grid-template-columns: 1fr; gap: 34px; }
   .profile-portrait-wrap { max-width: 250px; margin: 0; }
   .section,
   .career-section { padding: 58px 0; }
