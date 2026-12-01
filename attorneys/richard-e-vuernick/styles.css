@@ -329,3 +329,18 @@ body { max-width: 100%; overflow-x: clip; }
   .footer-grid > .footer-column:nth-child(2) a { min-height: 44px; display: inline-flex; align-items: center; }
   .footer-bottom { margin-top: 24px; }
 }
+
+/* Restrained profile portrait. Global header and footer rules live in /shared/global-chrome.css. */
+.profile-hero-inner { grid-template-columns: minmax(0,1fr) minmax(210px,270px); gap: 52px; }
+.profile-portrait-wrap { max-width: 260px; }
+.profile-portrait { aspect-ratio: 1 / 1; overflow: hidden; }
+.profile-portrait img { width: 100%; height: 100%; aspect-ratio: 1 / 1; object-fit: cover; object-position: center top; }
+
+@media (max-width: 880px) {
+  .profile-hero-inner { grid-template-columns: 1fr; gap: 30px; }
+  .profile-portrait-wrap { max-width: 220px; margin: 0; }
+}
+
+@media (max-width: 580px) {
+  .profile-portrait-wrap { max-width: 190px; }
+}
