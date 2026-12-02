@@ -19,3 +19,15 @@ if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches&&'Intersection
   const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('is-visible');observer.unobserve(entry.target)}}),{threshold:.08});
   items.forEach(item=>observer.observe(item));
 }
+const archiveLoad=document.querySelector('[data-archive-load]');
+const archiveExtra=[...document.querySelectorAll('[data-archive-extra]')];
+const archiveStatus=document.querySelector('[data-archive-status]');
+archiveLoad?.addEventListener('click',()=>{
+  archiveExtra.forEach(card=>{
+    card.hidden=false;
+    card.classList.add('is-visible');
+  });
+  archiveLoad.hidden=true;
+  if(archiveStatus) archiveStatus.textContent='All insight items included in this mockup are now displayed.';
+  archiveExtra[0]?.querySelector('a')?.focus();
+});

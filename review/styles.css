@@ -12,3 +12,25 @@
 @media(max-width:580px){.status-path{gap:5px;font-size:.54rem}}
 
 .hero::after{content:"";right:-18px;bottom:-45px;width:225px;aspect-ratio:1.15;background:url("assets/kv-logo-white.png") no-repeat left center/auto 100%;opacity:.045;font-size:0;letter-spacing:0}
+.preview-launch{display:inline-flex;margin-top:14px;padding:10px 14px;border:1px solid rgba(255,255,255,.45);background:transparent;color:var(--white);font:inherit;font-size:.67rem;font-weight:800;letter-spacing:.07em;text-transform:uppercase;cursor:pointer}
+.preview-launch:hover,.preview-launch:focus-visible{border-color:var(--gold);background:var(--gold);color:var(--navy)}
+.preview-dialog{width:min(96vw,1400px);height:min(94vh,980px);max-width:none;max-height:none;padding:0;border:0;background:transparent;color:var(--ink)}
+.preview-dialog::backdrop{background:rgba(3,9,19,.82);backdrop-filter:blur(4px)}
+.preview-panel{height:100%;padding:20px;background:var(--cloud);box-shadow:0 30px 90px rgba(0,0,0,.45);display:flex;flex-direction:column}
+.preview-header{display:flex;align-items:flex-start;justify-content:space-between;gap:24px;padding-bottom:14px;border-bottom:1px solid var(--line)}
+.preview-header .kicker{margin-bottom:4px;color:var(--blue)}
+.preview-header h2{margin:0;color:var(--navy);font-size:1.35rem;letter-spacing:-.03em}
+.preview-close{width:40px;height:40px;border:1px solid var(--navy);background:var(--navy);color:var(--white);font-size:1.55rem;line-height:1;cursor:pointer}
+.preview-toolbar{display:grid;grid-template-columns:auto minmax(210px,1fr) auto auto;align-items:center;gap:10px;padding:14px 0}
+.preview-toolbar label{color:var(--navy);font-size:.66rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
+.preview-toolbar select{min-width:0;padding:10px 34px 10px 11px;border:1px solid #aeb7c2;background:var(--white);color:var(--navy);font:inherit;font-size:.78rem}
+.device-switcher{display:flex;border:1px solid var(--navy)}
+.device-switcher button{padding:10px 12px;border:0;border-right:1px solid var(--navy);background:var(--white);color:var(--navy);font:inherit;font-size:.62rem;font-weight:800;letter-spacing:.05em;text-transform:uppercase;cursor:pointer}
+.device-switcher button:last-child{border-right:0}.device-switcher button[aria-pressed="true"]{background:var(--navy);color:var(--white)}
+.preview-new-tab{padding:10px 12px;border:1px solid var(--gold);background:var(--gold);color:var(--navy);font-size:.62rem;font-weight:800;letter-spacing:.05em;text-transform:uppercase}
+.preview-size{margin:0 0 8px;color:var(--muted);font-size:.68rem;text-align:center}
+.preview-stage{min-height:0;flex:1;overflow:auto;padding:18px;background:#dce1e7;box-shadow:inset 0 0 0 1px #c7ced7}
+.preview-frame-shell{width:1180px;height:100%;min-height:560px;margin-inline:auto;background:var(--white);box-shadow:0 14px 45px rgba(7,22,47,.24);transition:width .2s ease}
+.preview-frame-shell[data-device="tablet"]{width:768px}.preview-frame-shell[data-device="mobile"]{width:390px}
+.preview-frame-shell iframe{display:block;width:100%;height:100%;min-height:560px;border:0;background:var(--white)}
+@media(max-width:760px){.preview-dialog{width:100vw;height:100vh}.preview-panel{padding:14px}.preview-toolbar{grid-template-columns:1fr}.device-switcher{width:100%}.device-switcher button{flex:1}.preview-new-tab{text-align:center}.preview-stage{padding:10px}.preview-frame-shell{margin-inline:0}}

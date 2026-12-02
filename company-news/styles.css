@@ -76,6 +76,12 @@ h2{margin-bottom:0;color:var(--navy);font-size:clamp(2.5rem,4.8vw,4.8rem);letter
 .news-card h3{color:var(--navy);font-size:1.45rem;letter-spacing:-.025em}
 .news-card p{color:var(--muted);font-size:.85rem}
 .news-card .text-link{margin-top:auto;align-self:flex-start}
+.archive-controls{display:flex;align-items:center;justify-content:center;flex-direction:column;gap:12px;margin-top:28px;text-align:center}
+.archive-load-more{min-width:245px;cursor:pointer;font:inherit}
+.button-outline{border:1px solid var(--navy);background:transparent;color:var(--navy)}
+.button-outline:hover{background:var(--navy);color:var(--white)}
+.archive-status{margin:0;color:var(--muted);font-size:.75rem}
+.archive-extra[hidden]{display:none}
 .channel-strip{background:var(--navy);color:var(--white)}
 .channel-grid{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center}
 .channel-grid h2{color:var(--white)}
