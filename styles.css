@@ -150,11 +150,11 @@ h2 { margin-bottom: 0; color: var(--navy); font-size: clamp(2.4rem, 5vw, 4.8rem)
 .check-list li::before { content: ""; position: absolute; left: 0; top: .7em; width: 10px; height: 1px; background: var(--gold); }
 .legal-note { max-width: 750px; margin: 24px 0 0; color: rgba(255,255,255,.7); font-size: .73rem; }
 .whistleblower-visual { position: relative; }
-.visual-frame { position: relative; overflow: hidden; }
+.visual-frame { position: relative; overflow: hidden; aspect-ratio: 16 / 9; max-height: 420px; }
 .visual-frame::before, .visual-frame::after { content: none; }
 .visual-frame::before { top: -8px; left: -8px; border-top: 2px solid; border-left: 2px solid; }
 .visual-frame::after { right: -8px; bottom: -8px; border-right: 2px solid; border-bottom: 2px solid; }
-.visual-frame img { width: 100%; aspect-ratio: 16/10; object-fit: cover; object-position: center; filter: saturate(.65) contrast(1.05); }
+.visual-frame img { width: 100%; height: 100%; object-fit: cover; object-position: center; filter: saturate(.65) contrast(1.05); }
 .visual-stat { position: absolute; right: 18px; bottom: 18px; display: flex; align-items: center; gap: 12px; padding: 13px 17px; background: var(--gold); color: var(--navy); box-shadow: var(--shadow); }
 .visual-stat span { font-size: 2rem; font-weight: 900; }
 .visual-stat p { margin: 0; font-size: .65rem; font-weight: 800; line-height: 1.4; letter-spacing: .06em; text-transform: uppercase; }
