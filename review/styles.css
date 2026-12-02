@@ -10,3 +10,5 @@
 .status-path{display:flex;align-items:center;flex-wrap:wrap;gap:7px;margin-top:10px;color:rgba(255,255,255,.68);font-size:.62rem;font-weight:800;letter-spacing:.04em;text-transform:uppercase}
 .status-path span:first-child{color:#8fc6ff}.status-path b{color:var(--gold-2)}
 @media(max-width:580px){.status-path{gap:5px;font-size:.54rem}}
+
+.hero::after{content:"";right:-18px;bottom:-45px;width:225px;aspect-ratio:1.15;background:url("assets/kv-logo-white.png") no-repeat left center/auto 100%;opacity:.045;font-size:0;letter-spacing:0}

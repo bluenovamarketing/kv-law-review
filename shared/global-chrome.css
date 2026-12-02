@@ -240,3 +240,63 @@
   .footer-bottom div { gap: 16px; }
   .footer-bottom a { min-height: 26px; }
 }
+
+/* Use the firm's actual logo artwork for every decorative KV treatment. */
+.contact-band::after,
+body.brand-mark-hero .page-hero::after {
+  content: "" !important;
+  position: absolute;
+  right: -30px;
+  bottom: -100px;
+  width: clamp(240px, 32vw, 450px);
+  aspect-ratio: 1.15;
+  height: auto;
+  background: url("../assets/kv-logo-white.png") no-repeat left center / auto 100% !important;
+  color: transparent !important;
+  opacity: .07;
+  font-size: 0 !important;
+  line-height: 0 !important;
+  pointer-events: none;
+}
+
+.contact-mark {
+  right: -30px !important;
+  bottom: -100px !important;
+  width: clamp(240px, 32vw, 450px);
+  aspect-ratio: 1.15;
+  height: auto;
+  overflow: hidden;
+  background: url("../assets/kv-logo-white.png") no-repeat left center / auto 100%;
+  color: transparent !important;
+  opacity: .07;
+  font-size: 0 !important;
+  line-height: 0 !important;
+  pointer-events: none;
+}
+
+.kv-mark-crop {
+  display: block !important;
+  width: min(58%, 118px);
+  aspect-ratio: .94;
+  position: relative;
+  overflow: hidden !important;
+  background: url("../assets/kv-logo-white.png") no-repeat left center / auto 100%;
+}
+
+.kv-mark-crop img {
+  display: none !important;
+}
+
+.portrait-placeholder b { display: none !important; }
+.placeholder-media { color: transparent !important; font-size: 0 !important; }
+.placeholder-media .kv-mark-crop { width: min(42%, 132px); }
+
+@media (max-width: 580px) {
+  .contact-band::after,
+  body.brand-mark-hero .page-hero::after,
+  .contact-mark {
+    right: -45px !important;
+    bottom: -55px !important;
+    width: 245px;
+  }
+}
